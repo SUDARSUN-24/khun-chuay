@@ -1,5 +1,7 @@
 # 🙏 Khun Chuay (คุณช่วย): a LINE bot for everyday life in Thailand
 
+[![Tests](https://github.com/SUDARSUN-24/khun-chuay/actions/workflows/tests.yml/badge.svg)](https://github.com/SUDARSUN-24/khun-chuay/actions/workflows/tests.yml)
+
 **Split the bill with friends using PromptPay QR codes, and get PM2.5 + rain alerts for exactly where you are, inside the LINE app everyone in Thailand already uses.**
 
 No app to install and no website. Add the bot as a friend or drop it into your group chat. It runs free on Cloudflare's edge network, and answers in Thai or English depending on how you write to it.
