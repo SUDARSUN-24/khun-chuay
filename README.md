@@ -1,4 +1,4 @@
-# 🙏 Khun Chuay (คุณช่วย): a LINE bot for everyday life in Thailand
+# Khun Chuay (คุณช่วย): a LINE bot for everyday life in Thailand
 
 [![Tests](https://github.com/SUDARSUN-24/khun-chuay/actions/workflows/tests.yml/badge.svg)](https://github.com/SUDARSUN-24/khun-chuay/actions/workflows/tests.yml)
 
@@ -8,11 +8,11 @@ No app to install and no website. Add the bot as a friend or drop it into your g
 
 ---
 
-## 📱 No commands to remember: just tap
+## No commands to remember: just tap
 
 ![The button menu under the chat](assets/richmenu.png)
 
-A button menu sits under the chat. Tapping **💸 หารบิล** starts a short conversation:
+A button menu sits under the chat. Tapping the **💸 หารบิล** (split the bill) button starts a short conversation:
 
 ```
 🤖 💸 ยอดรวมทั้งบิลเท่าไหร่?                    you: 1850
@@ -22,7 +22,7 @@ A button menu sits under the chat. Tapping **💸 หารบิล** starts a 
 ```
 First time? It asks for your PromptPay number before the bill and remembers it after that. In group chats (where LINE shows no menu) the same conversation starts by typing **หารบิล**. Only the person who started it can answer, and dinner chatter in between is ignored. Fast typers can still use one-line shortcuts like `หาร 1850 4 vat sc`.
 
-## 💸 Split bills with PromptPay
+## Split bills with PromptPay
 
 ```
 Aom:   หาร 1,850 4 คน vat sc
@@ -45,12 +45,12 @@ Aom:   ใครยังไม่จ่าย  →  🤖 ⏳ ยังเหล
 
 - **Real PromptPay QR codes** that any Thai banking app can scan, with the amount already filled in. The QR is **generated inside the bot** (EMVCo payload + CRC16 + a hand-written PNG encoder), so no third-party QR service ever sees anyone's phone number.
 - Thai restaurant maths: **service charge 10% first, then VAT 7% on top**. Calculations are done in satang (whole numbers), and shares are rounded *up*, so the payer is never short.
-- **Payment tracking** with buttons: who has paid, how much is still owed, and 🎉 when everyone's done.
+- **Payment tracking** with buttons: who has paid, how much is still owed, and a thank-you message when everyone's done.
 - Understands how people actually type: `หาร 1850 4`, `หาร1,850 4คน vat`, `แชร์ 900 3 ภาษี`, `split ฿2,400.50 3 people +10%`.
 - `qr 500` gives a quick PromptPay QR to receive ฿500 (handy for selling things).
 - PromptPay ID set once per person (`ตั้งพร้อมเพย์ 081…`) and works in every group. It's shown masked (`081-xxx-5678`).
 
-## 😷 PM2.5 + ☔ rain where you are
+## PM2.5 + rain where you are
 
 ```
 (shares location near Siam)
@@ -66,7 +66,7 @@ Aom:   ใครยังไม่จ่าย  →  🤖 ⏳ ยังเหล
 ```
 *(Real output from live data.)*
 
-- **Real measurements** from the nearest of Thailand's ~170 official Pollution Control Department stations, using **Thailand's own PM2.5 bands** (🔵 ≤15, 🟢 ≤25, 🟡 ≤37.5, 🟠 ≤75, 🔴 >75 µg/m³) with advice to match.
+- **Real measurements** from the nearest of Thailand's ~170 official Pollution Control Department stations, using **Thailand's own PM2.5 bands** (🔵 blue ≤15, 🟢 green ≤25, 🟡 yellow ≤37.5, 🟠 orange ≤75, 🔴 red >75 µg/m³) with advice to match.
 - Forecasts: PM2.5 getting worse later today, rain windows ("☔ 80% chance 17:00–19:00, take an umbrella"), feels-like temperature and heat warnings.
 - `แจ้งเตือน 7` sends a **morning summary every day at 7:00**. `เตือนฝน` warns you **before rain arrives**.
 - Works anywhere in Thailand (Bangkok, Chiang Mai, Phuket...), in private chats and in groups.
