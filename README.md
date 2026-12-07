@@ -6,6 +6,15 @@
 
 No app to install and no website. Add the bot as a friend or drop it into your group chat. It runs free on Cloudflare's edge network, and answers in Thai or English depending on how you write to it.
 
+| | |
+| --- | --- |
+| **What it is** | A LINE bot for Thailand: split bills with PromptPay QR codes, and get PM2.5 and rain alerts |
+| **Live demo** | No public LINE account yet. You can try the real bot code in a simulated chat (below). Case study: https://sudasun.vercel.app/work/khun-chuay |
+| **Stack** | JavaScript on Cloudflare Workers, Cloudflare KV, the LINE Messaging API, PromptPay (EMVCo) QR codes, Air4Thai and Open-Meteo data |
+| **Run it** | `npm install`, then `npm run try`. See [Try it in 30 seconds](#try-it-in-30-seconds-no-accounts-needed) |
+| **Tests** | `npm test` (21 tests). They run on GitHub Actions for every push |
+| **What I built** | I built all of it myself: the conversations, the QR code maker, the air and rain alerts, the chat simulator and the tests |
+
 ---
 
 ## No commands to remember: just tap
